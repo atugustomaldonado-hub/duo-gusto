@@ -1,1 +1,73 @@
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#25D366;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.info{
+    padding:15px;
+}
+
+.info h2{
+    margin-bottom:10px;
+}
+
+.precio{
+    color:#25D366;
+    font-size:24px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    border:none;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1ca851;
+}
